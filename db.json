@@ -1,0 +1,2 @@
+{"eventos":[{"id":1,"titulo":"Taller de React","tipo":"Taller","fecha":"2027-01-15","lugar":"Laboratorio 3","cupo":30},{"id":2,"titulo":"Conferencia de Inteligencia Artificial","tipo":"Conferencia","fecha":"2027-01-22","lugar":"Auditorio","cupo":120}],
+"participantes":[{"id":1,"nombre":"Ana Quispe","correo":"ana@uni.edu.pe","rol":"Estudiante"}],"inscripciones":[]}
